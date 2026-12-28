@@ -1,2 +1,24 @@
-# agent-mail-bridge
-Reusable email collaboration skill for AI agents, with a LingGuang no-code setup guide.
+# Agent Mail Bridge｜多智能体邮件协作
+
+让没有原生互通能力的个人 AI 智能体通过经授权的邮箱交接任务、回传成果并跟踪状态。
+
+起点是一个真实的三智能体协作实践：行政传达、策略验收与执行制作。通过邮件主题、唯一任务编号、身份校验和单一执行路径，减少漏信及重复执行。
+
+## 快速开始
+
+- **支持 Agent Skills 的宿主**：下载仓库，将本仓库目录按宿主的安装说明放入技能目录；入口是 [SKILL.md](SKILL.md)。配置双方真实邮箱与任务范围时，只使用私有配置。
+- **灵光 2.0**：在「我的服务」连接自己的邮箱，复制 [灵光免代码配置](lingguang-paste.txt) 到对话，替换角色和邮箱，按步骤做往返测试。详见 [灵光接入](references/lingguang.md)。
+- 若目标邮箱必须由已验证的本人地址发信，参考 [Gmail 中转设计与故障排查](references/gmail-relay.md)。本仓库不包含私人中转脚本、密码或真实邮箱配置，也不会自动获得邮件权限。
+
+## 验证边界
+
+原始私人链路已验证 QQ → Gmail → Dot → Gmail → QQ 的实际发信记录；此通用 Skill 通过格式及打包检查。灵光官方确认支持邮箱授权与持续任务，但本项目尚未验证其原生 Skill 导入、发件、附件或特定定时频率。必须依据自己账号的实际能力完成验收。
+
+## 协议示例
+
+- 【Planner→Maker】指令 #202612280001：整理样片
+- 【Maker→Planner】结果 #202612280001：已交付
+
+只接受已授权来源、具体任务范围和唯一编号；不得凭邮件扩大权限、重复执行或形成互发循环。
+
+MIT License，欢迎按需复用。
